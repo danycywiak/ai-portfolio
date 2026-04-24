@@ -11,6 +11,9 @@ export const metadata: Metadata = {
   title: 'Daniela Cywiak | AI Engineer & Data Scientist',
   description: 'Portfolio of Daniela Cywiak, AI Engineer and Data Scientist focused on machine learning, document intelligence, LLM systems, and data-driven automation.',
   generator: 'Next.js',
+  verification: {
+    google: "CfItLPtuQbEqkUMDHXBG1AqN46NQiSp592rW61hbpCg"
+  },
   icons: {
     icon: [
       {
