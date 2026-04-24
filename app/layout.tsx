@@ -8,9 +8,9 @@ const _geist = Geist({ subsets: ['latin'] })
 const _geistMono = Geist_Mono({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'v0 App',
-  description: 'Created with v0',
-  generator: 'v0.app',
+  title: 'Daniela Cywiak | AI Engineer & Data Scientist',
+  description: 'Portfolio of Daniela Cywiak, AI Engineer and Data Scientist focused on machine learning, document intelligence, LLM systems, and data-driven automation.',
+  generator: 'Next.js',
   icons: {
     icon: [
       {
